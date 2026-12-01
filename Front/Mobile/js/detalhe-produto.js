@@ -1,7 +1,7 @@
 "use strict";
 
 // ==========================================
-// 1. CATÁLOGO DE PRODUTOS
+// CATÁLOGO DE PRODUTOS
 // ==========================================
 
 const catalogo = {
@@ -12,7 +12,7 @@ const catalogo = {
 
     "Sorvete Chocolate": {
         tipo: "sorvete",
-        imagem: "imagens/sorvete-chocolate.png",
+        imagem: "imagens/sor-choco.jpg",
         descricao: "Cremoso e irresistível!",
         nota: "4,8",
         precos: {
@@ -24,7 +24,7 @@ const catalogo = {
 
     "Sorvete Morango": {
         tipo: "sorvete",
-        imagem: "imagens/sorvete-morango.png",
+        imagem: "imagens/sor-moran.jpg",
         descricao: "Doce e refrescante!",
         nota: "4,7",
         precos: {
@@ -36,7 +36,7 @@ const catalogo = {
 
     "Sorvete Baunilha": {
         tipo: "sorvete",
-        imagem: "imagens/sorvete-baunilha.png",
+        imagem: "imagens/sor-bauni.jpg",
         descricao: "Clássico e delicioso!",
         nota: "4,8",
         precos: {
@@ -48,7 +48,7 @@ const catalogo = {
 
     "Sorvete Flocos": {
         tipo: "sorvete",
-        imagem: "imagens/sorvete-flocos.png",
+        imagem: "imagens/sor-flocos.jpg",
         descricao: "Baunilha com pedaços de chocolate!",
         nota: "4,9",
         precos: {
@@ -72,7 +72,7 @@ const catalogo = {
 
     "Sorvete Coco": {
         tipo: "sorvete",
-        imagem: "imagens/sorvete-coco.png",
+        imagem: "imagens/sor-coco.jpg",
         descricao: "Leve e cheio de sabor!",
         nota: "4,6",
         precos: {
@@ -89,7 +89,7 @@ const catalogo = {
 
     "Sundae Morango": {
         tipo: "sundae",
-        imagem: "imagens/sundae-morango.png",
+        imagem: "imagens/sun-moran.jpg",
         descricao: "Sorvete com deliciosa calda de morango!",
         nota: "4,9",
         precos: {
@@ -101,7 +101,7 @@ const catalogo = {
 
     "Sundae Chocolate": {
         tipo: "sundae",
-        imagem: "imagens/sundae-chocolate.png",
+        imagem: "imagens/sun-choco.jpg",
         descricao: "Sorvete com calda de chocolate!",
         nota: "4,8",
         precos: {
@@ -113,7 +113,7 @@ const catalogo = {
 
     "Sundae Caramelo": {
         tipo: "sundae",
-        imagem: "imagens/sundae-caramelo.png",
+        imagem: "imagens/sun-caram.jpg",
         descricao: "Sorvete com calda de caramelo!",
         nota: "4,7",
         precos: {
@@ -125,7 +125,7 @@ const catalogo = {
 
     "Sundae Especial": {
         tipo: "sundae",
-        imagem: "imagens/sundae-chocolate-morango.png",
+        imagem: "imagens/sun_moran_choco.png",
         descricao: "Uma combinação de chocolate e morango!",
         nota: "5,0",
         precos: {
@@ -142,7 +142,7 @@ const catalogo = {
 
     "Milk-shake Oreo": {
         tipo: "Sorvete",
-        imagem: "imagens/milkshake-oreo.png",
+        imagem: "imagens/milk-oreo.jpg",
         descricao: "Cremoso e delicioso!",
         nota: "5,0",
         precos: {
@@ -155,7 +155,7 @@ const catalogo = {
 
     "Coca-Cola": {
         tipo: "bebida",
-        imagem: "imagens/coca-cola.png",
+        imagem: "imagens/coca.jpeg",
         descricao: "Refrigerante gelado!",
         nota: "4,8",
         precos: {
@@ -167,7 +167,7 @@ const catalogo = {
 
     "Água Mineral": {
         tipo: "bebida",
-        imagem: "imagens/agua-mineral.png",
+        imagem: "imagens/agua.jpeg",
         descricao: "Clássica e deliciosa!",
         nota: "4,7",
         precos: {
@@ -178,7 +178,7 @@ const catalogo = {
 
     "Milk-shake Caramelo": {
         tipo: "Sorvete",
-        imagem: "imagens/milkshake-caramelo.png",
+        imagem: "imagens/milk-caram.png",
         descricao: "Três sabores em um só!",
         nota: "4,9",
         precos: {
@@ -190,7 +190,7 @@ const catalogo = {
 
     "Milk-shake Morango": {
         tipo: "Sorvete",
-        imagem: "imagens/milkshake-morango.png",
+        imagem: "imagens/milk-moran.jpg",
         descricao: "Delicioso e cheio de sabor!",
         nota: "4,8",
         precos: {
@@ -202,7 +202,7 @@ const catalogo = {
 
     "Milk-shake Ovomaltine": {
         tipo: "Sorvete",
-        imagem: "imagens/milkshake-ovomaltine.png",
+        imagem: "imagens/milk-ovomaltine.jpg",
         descricao: "Crocante e muito cremoso!",
         nota: "4,9",
         precos: {
@@ -214,7 +214,7 @@ const catalogo = {
 
     "Milk-shake Ninho": {
         tipo: "Sorvete",
-        imagem: "imagens/milkshake-ninho.png",
+        imagem: "imagens/milk-ninho.jpg",
         descricao: "Suave, doce e irresistível!",
         nota: "4,8",
         precos: {
@@ -224,9 +224,9 @@ const catalogo = {
         }
     },
 
-    "Milk-shake Paçoca": {
+    "Milk-shake Nutella": {
         tipo: "Sorvete",
-        imagem: "imagens/milkshake-pacoca.png",
+        imagem: "imagens/milk-nutella.jpeg",
         descricao: "Uma combinação deliciosa!",
         nota: "4,9",
         precos: {
@@ -240,7 +240,7 @@ const catalogo = {
 
 
 // ==========================================
-// 2. NORMALIZAÇÃO DOS NOMES
+//  NORMALIZAÇÃO DOS NOMES
 // ==========================================
 
 function normalizarNome(nome) {
@@ -255,7 +255,7 @@ function normalizarNome(nome) {
 
 
 // ==========================================
-// 3. APELIDOS PARA RECONHECER OS PRODUTOS
+// APELIDOS PARA RECONHECER OS PRODUTOS
 // ==========================================
 
 const apelidosProdutos = {
@@ -300,7 +300,7 @@ const apelidosProdutos = {
 
 
 // ==========================================
-// 4. FORMATAÇÃO DE PREÇOS
+// FORMATAÇÃO DE PREÇOS
 // ==========================================
 
 const moeda = valor => Number(valor).toLocaleString("pt-BR", {
@@ -313,7 +313,7 @@ const moeda = valor => Number(valor).toLocaleString("pt-BR", {
 
 
 // ==========================================
-// 5. IDENTIFICA O PRODUTO PELA URL
+// IDENTIFICA O PRODUTO PELA URL
 // ==========================================
 
 const parametros = new URLSearchParams(window.location.search);
@@ -352,7 +352,7 @@ const produto = nomeSelecionado ? catalogo[nomeSelecionado] : null;
 
 
 // ==========================================
-// 6. VERIFICA SE O PRODUTO EXISTE
+// VERIFICA SE O PRODUTO EXISTE
 // ==========================================
 
 if (!produto) {
@@ -365,7 +365,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 7. MOSTRA OS DADOS DO PRODUTO
+    // MOSTRA OS DADOS DO PRODUTO
     // ==========================================
 
     const nomeProduto = document.getElementById("nomeProduto");
@@ -408,7 +408,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 8. CONFIGURA OS BOTÕES DE VOLTAR
+    // CONFIGURA OS BOTÕES DE VOLTAR
     // ==========================================
 
     const botaoVoltar = document.getElementById("botaoVoltar");
@@ -447,7 +447,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 9. CONFIGURA OS ADICIONAIS
+    // CONFIGURA OS ADICIONAIS
     // ==========================================
 
     const secaoAdicionais = document.getElementById("secaoAdicionais");
@@ -485,7 +485,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 10. CRIA AS OPÇÕES DE TAMANHO
+    // CRIA AS OPÇÕES DE TAMANHO
     // ==========================================
 
     const areaTamanhos = document.getElementById("opcoesTamanho");
@@ -536,7 +536,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 11. ELEMENTOS DA TELA
+    // ELEMENTOS DA TELA
     // ==========================================
 
     const quantidade = document.getElementById("quantidadeProduto");
@@ -551,7 +551,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 12. CALCULA O TOTAL
+    // CALCULA O TOTAL
     // ==========================================
 
     function calcularTotal() {
@@ -654,7 +654,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 13. ATUALIZA O PREÇO AUTOMATICAMENTE
+    // ATUALIZA O PREÇO AUTOMATICAMENTE
     // ==========================================
 
     document.querySelectorAll('input[name="tamanho"]').forEach(item => {
@@ -679,7 +679,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 14. ADICIONAR AO CARRINHO
+    // ADICIONAR AO CARRINHO
     // ==========================================
 
     if (botaoAdicionar) {
@@ -840,7 +840,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 15. CARREGA AVALIAÇÕES
+    // CARREGA AVALIAÇÕES
     // ==========================================
 
     function carregarAvaliacoes(nome) {
@@ -943,7 +943,7 @@ if (!produto) {
 
 
     // ==========================================
-    // 16. CALCULA O PREÇO INICIAL
+    // CALCULA O PREÇO INICIAL
     // ==========================================
 
     calcularTotal();
