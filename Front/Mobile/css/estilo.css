@@ -1,4 +1,3 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap');
 
 
@@ -190,9 +189,9 @@ button:hover {
     display: inline-block;
     color: #e75480;
     text-decoration: none;
-    font-size: 30px;
+    font-size: 13px;
     white-space: nowrap;
-    margin: 20px auto 0;
+    margin: 15px auto 0;
 }
 
 .voltar:hover {
@@ -251,6 +250,17 @@ button:hover {
     flex-shrink: 0;
 }
 
+.voltar-login {
+    color: #666666;
+    font-size: 13px;
+    margin: 5px 0 0;
+}
+
+.voltar-login a {
+    color: #e75480;
+    font-weight: bold;
+    text-decoration: none;
+}
 
 
 /* ==========================================
