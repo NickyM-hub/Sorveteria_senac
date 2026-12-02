@@ -2331,17 +2331,22 @@ button:hover {
 
 .pagina-topo {
     width: 100%;
-
     display: flex;
     align-items: center;
-    gap: 15px;
-
+    justify-content: center;
+    position: relative;
     padding: 8px 0;
+}
+
+.pagina-topo .voltar {
+    position: absolute;
+    left: 0;
 }
 
 .pagina-topo > section {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 3px;
 }
 
@@ -2350,15 +2355,15 @@ button:hover {
     font-size: 10px;
     font-weight: bold;
     letter-spacing: 1px;
+    text-align: center;
 }
 
 .pagina-topo h1 {
     color: #805466;
     font-size: 25px;
-    font-weight: 800;
+    text-align: center;
+    margin: 0;
 }
-
-
 
 /* ========================================
    CARTÃO DE INTRODUÇÃO
@@ -2544,6 +2549,8 @@ button:hover {
 .formulario input::placeholder {
     color: #aaaaaa;
 }
+
+
 
 
 /* ========================================
