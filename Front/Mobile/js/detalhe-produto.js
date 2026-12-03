@@ -60,7 +60,7 @@ const catalogo = {
 
     "Sorvete Napolitano": {
         tipo: "sorvete",
-        imagem: "imagens/sorvete-napolitano.png",
+        imagem: "imagens/sor-napoli.jpg",
         descricao: "Chocolate, morango e baunilha!",
         nota: "4,8",
         precos: {
