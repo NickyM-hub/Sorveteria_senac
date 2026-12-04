@@ -3486,7 +3486,6 @@ button:hover {
 /* ==========================================
    INFORMAÇÕES DO PRODUTO
 ========================================== */
-
 .detalhe-produto {
     display: flex;
     flex-direction: column;
@@ -3504,6 +3503,7 @@ button:hover {
     width: 100%;
     max-width: 240px;
     height: 190px;
+
      
     object-fit: contain;
     margin-bottom: 12px;
@@ -3805,15 +3805,15 @@ button:hover {
 @media (max-width: 360px) {
 
     .pagina-produto {
-        padding: 15px 10px 100px;
+        padding: 15px;
     }
 
     .topo-produto h1 {
-        font-size: 19px;
+        font-size: 15px;
     }
 
     .informacoes-detalhe h2 {
-        font-size: 19px;
+        font-size: 15px;
     }
 
     .detalhe-produto,

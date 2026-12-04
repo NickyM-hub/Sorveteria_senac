@@ -135,7 +135,7 @@ function desenharCarrinho() {
         return;
     }
 
-    // Cria os produtos do carrinho.
+ 
 
     carrinho.forEach((item, indice) => {
 
