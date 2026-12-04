@@ -184,40 +184,32 @@
 
 
     <!-- Resumo do pedido -->
-    <section class="resumo-pedido">
+        <section class="resumo-produto" aria-label="Resumo do pedido">
 
-        <div class="total-produto">
+            <section class="controle-quantidade">
 
-            <span>Total do produto</span>
+                <span>Quantidade</span>
 
-            <strong id="totalProduto">R$ 9,50</strong>
+                <section class="botoes-quantidade">
 
-        </div>
+                    <button type="button" id="diminuirQuantidade"
+                        aria-label="Diminuir quantidade">−</button>
 
+                    <output id="quantidadeProduto" aria-live="polite">1</output>
 
-        <label for="quantidadeProduto">Quantidade</label>
+                    <button type="button" id="aumentarQuantidade"
+                        aria-label="Aumentar quantidade">+</button>
 
-        <select id="quantidadeProduto">
+                </section>
 
-            <option value="1">1 unidade</option>
+            </section>
 
-            <option value="2">2 unidades</option>
+            <p class="linha-total">
+                <span>Total do pedido</span>
+                <strong id="totalProduto">R$ 15,50</strong>
+            </p>
 
-            <option value="3">3 unidades</option>
-
-            <option value="4">4 unidades</option>
-
-            <option value="5">5 unidades</option>
-
-        </select>
-
-
-        <p id="mensagemCarrinho"
-           class="mensagem-produto"
-           role="status"
-           hidden></p>
-
-    </section>
+        </section>
 
 
     <!-- Avaliações dos clientes -->
