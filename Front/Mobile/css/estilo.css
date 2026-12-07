@@ -3549,7 +3549,8 @@ button:hover {
 
 .preco-detalhe {
     color: #e75480;
-    font-size: 22px;
+    font-size: 17px;
+    margin-bottom: 8px;
 }
 
 /* ==========================================
@@ -3584,8 +3585,8 @@ button:hover {
 
 .opcoes-tamanho {
     display: flex;
-    flex-direction: column;
-    gap: 10px;
+    flex-direction: row;
+    gap: 8px;
 }
 
 .opcoes-tamanho label {
@@ -3598,7 +3599,7 @@ button:hover {
 
     background-color: #fff0f5;
     border: 1px solid #f5bfd2;
-    border-radius: 12px;
+    border-radius: 10px;
 
     font-size: 13px;
     cursor: pointer;

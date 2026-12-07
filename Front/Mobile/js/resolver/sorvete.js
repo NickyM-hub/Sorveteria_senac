@@ -1,142 +1,119 @@
+// PRODUTOS DE TESTE
+// Futuramente serão recebidos do banco de dados.
 
-"use strict";
-
-// ==========================================
-// 1. CATÁLOGO DE SORVETES E SUNDAES
-// ==========================================
-
-const catalogoSorvetes = {
-
-    "Sorvete Chocolate": {
+const produtos = [
+    {
+        id: 1,
+        nome: "Sorvete de Chocolate",
+        descricao: "Delicioso sorvete de chocolate.",
+        preco: 9.50,
         imagem: "imagens/sorvete-chocolate.png",
-        descricao: "Cremoso e irresistível!",
-        nota: "4,8",
-        precos: { 200: 9.50, 350: 14.90, 500: 17.70 }
+        categoria: "sorvete"
     },
 
-    "Sorvete Morango": {
+    {
+        id: 2,
+        nome: "Sorvete de Morango",
+        descricao: "Sorvete cremoso com sabor de morango.",
+        preco: 9.50,
         imagem: "imagens/sorvete-morango.png",
-        descricao: "Doce e refrescante!",
-        nota: "4,7",
-        precos: { 200: 9.50, 350: 14.90, 500: 17.70 }
+        categoria: "sorvete"
     },
 
-    "Sorvete Baunilha": {
+    {
+        id: 3,
+        nome: "Sorvete de Baunilha",
+        descricao: "Clássico sorvete de baunilha.",
+        preco: 9.50,
         imagem: "imagens/sorvete-baunilha.png",
-        descricao: "Clássico e delicioso!",
-        nota: "4,8",
-        precos: { 200: 9.50, 350: 14.90, 500: 17.70 }
+        categoria: "sorvete"
     },
 
-    "Sorvete Flocos": {
-        imagem: "imagens/sorvete-flocos.png",
-        descricao: "Baunilha com pedaços de chocolate!",
-        nota: "4,9",
-        precos: { 200: 9.50, 350: 14.90, 500: 17.70 }
-    },
-
-    "Sorvete Napolitano": {
-        imagem: "imagens/sorvete-napolitano.png",
-        descricao: "Chocolate, morango e baunilha!",
-        nota: "4,8",
-        precos: { 200: 9.50, 350: 14.90, 500: 17.70 }
-    },
-
-    "Sorvete Coco": {
-        imagem: "imagens/sorvete-coco.png",
-        descricao: "Leve e cheio de sabor!",
-        nota: "4,6",
-        precos: { 200: 9.50, 350: 14.90, 500: 17.70 }
-    },
-
-    "Sundae Morango": {
-        imagem: "imagens/sundae-morango.png",
-        descricao: "Sorvete com deliciosa calda de morango!",
-        nota: "4,9",
-        precos: { 200: 12.50, 350: 16.50, 500: 20.50 }
-    },
-
-    "Sundae Chocolate": {
+    {
+        id: 4,
+        nome: "Sundae de Chocolate",
+        descricao: "Sorvete com cobertura de chocolate.",
+        preco: 14.90,
         imagem: "imagens/sundae-chocolate.png",
-        descricao: "Sorvete com calda de chocolate!",
-        nota: "4,8",
-        precos: { 200: 12.50, 350: 16.50, 500: 20.50 }
-    },
-
-    "Sundae Caramelo": {
-        imagem: "imagens/sundae-caramelo.png",
-        descricao: "Sorvete com calda de caramelo!",
-        nota: "4,7",
-        precos: { 200: 12.50, 350: 16.50, 500: 20.50 }
-    },
-
-    "Sundae Especial": {
-        imagem: "imagens/sundae-chocolate-morango.png",
-        descricao: "Uma combinação de chocolate e morango!",
-        nota: "5,0",
-        precos: { 200: 14.50, 350: 18.50, 500: 22.50 }
+        categoria: "sundae"
     }
-
-};
-
-
-// ==========================================
-// 2. LINKS DOS PRODUTOS
-// ==========================================
-
-const produtosSorvetesPorSlug = {
-
-    "sorvete-chocolate": "Sorvete Chocolate",
-    "sorvete-morango": "Sorvete Morango",
-    "sorvete-baunilha": "Sorvete Baunilha",
-    "sorvete-flocos": "Sorvete Flocos",
-    "sorvete-napolitano": "Sorvete Napolitano",
-    "sorvete-coco": "Sorvete Coco",
-
-    "sundae-morango": "Sundae Morango",
-    "sundae-chocolate": "Sundae Chocolate",
-    "sundae-caramelo": "Sundae Caramelo",
-    "sundae-especial": "Sundae Especial"
-
-};
+];
 
 
-// ==========================================
-// 3. IDENTIFICA O PRODUTO PELA URL
-// ==========================================
-
-const parametrosSorvetes =
-    new URLSearchParams(window.location.search);
-
-const slugSorvete = parametrosSorvetes.get("produto");
-const nomeSorvete = parametrosSorvetes.get("nome");
-
-const produtoSelecionadoSorvete =
-    nomeSorvete || produtosSorvetesPorSlug[slugSorvete];
-
-const sorvete = produtoSelecionadoSorvete
-    ? catalogoSorvetes[produtoSelecionadoSorvete]
-    : null;
+// FORMATAR PREÇO
+function formatarPreco(valor) {
+    return valor.toLocaleString("pt-BR", {
+        style: "currency",
+        currency: "BRL"
+    });
+}
 
 
-// ==========================================
-// 4. REDIRECIONA PARA OS DETALHES
-// ==========================================
+// CRIAR CARD DO PRODUTO
+function criarCard(produto) {
 
-if (!sorvete) {
+    const artigo = document.createElement("article");
+    artigo.classList.add("card-produto");
 
-    alert("Sorvete não encontrado.");
+    const imagem = document.createElement("img");
+    imagem.src = produto.imagem;
+    imagem.alt = produto.nome;
 
-    window.location.replace("inicio.html");
+    const nome = document.createElement("h3");
+    nome.textContent = produto.nome;
 
-} else {
+    const descricao = document.createElement("p");
+    descricao.textContent = produto.descricao;
 
-    const urlDetalhes =
-        "detalhes-produto.html?nome=" +
-        encodeURIComponent(produtoSelecionadoSorvete);
+    const preco = document.createElement("strong");
+    preco.textContent = formatarPreco(produto.preco);
 
-    // A identificação fica disponível para a tela de detalhes.
-    console.log("Produto selecionado:", produtoSelecionadoSorvete);
-    console.log("Abrir:", urlDetalhes);
+    const botao = document.createElement("button");
+    botao.type = "button";
+    botao.textContent = "Ver produto";
+
+    botao.addEventListener("click", function () {
+
+        window.location.href =
+            `produto.html?id=${produto.id}`;
+
+    });
+
+    artigo.appendChild(imagem);
+    artigo.appendChild(nome);
+    artigo.appendChild(descricao);
+    artigo.appendChild(preco);
+    artigo.appendChild(botao);
+
+    return artigo;
+}
+
+
+// MOSTRAR PRODUTOS NA TELA
+function carregarProdutos() {
+
+    const listaSorvetes =
+        document.getElementById("listaSorvetes");
+
+    const listaSundaes =
+        document.getElementById("listaSundaes");
+
+    produtos.forEach(function (produto) {
+
+        const card = criarCard(produto);
+
+        if (produto.categoria === "sorvete") {
+            listaSorvetes.appendChild(card);
+        }
+
+        if (produto.categoria === "sundae") {
+            listaSundaes.appendChild(card);
+        }
+
+    });
 
 }
+
+
+// INICIAR
+carregarProdutos();
